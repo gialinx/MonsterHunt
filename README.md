@@ -3,7 +3,7 @@
 Game hành động góc nhìn thứ 3 lấy cảm hứng từ **Sekiro**: chiến đấu posture / parry / kết liễu, lén lút ám sát, và **co-op 1–4 người** vào phòng bằng mã.
 Dự án cá nhân của **Vũ Quyền Gia Linh**, làm bằng **Unity 6 (URP)** từ 10/2026.
 
-- ▶️ Video gameplay: *(sẽ cập nhật)*
+- ▶️ Video gameplay: https://youtu.be/iUaXApOrHWI
 - 🎮 Bản chơi thử (Windows): *(sẽ cập nhật)*
 
 > ⚠️ Repo này **chỉ chứa code, cài đặt project và tài liệu thiết kế**. Model, hoạt ảnh, hiệu ứng, âm thanh dùng asset bên thứ 3 (Asset Store, Mixamo...) nên không được phép đăng công khai. Vì vậy tải repo về sẽ **không mở chơi được** trong Unity, muốn chơi thì dùng bản build ở trên.
